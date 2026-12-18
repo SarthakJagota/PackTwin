@@ -1,0 +1,7 @@
+/.venv/
+/venv/
+/data/raw/
+/data/processed/design_history.json
+/data/processed/design_history.lock
+__pycache__/
+*.py[cod]
